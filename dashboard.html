@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard | Mt. Makatubong</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+
+    <section class="pre-header">
+        <div class="container">
+            <span>📞 0916 836 4726</span>
+            <span>📍 Brgy. Santa Cruz, Sumulong Highway, Antipolo, Philippines</span>
+            <span>🕒 Status: Always Open</span>
+        </div>
+    </section>
+
+    <header class="main-header">
+        <div class="container header-flex">
+            <div class="logo">
+                <h1>MT.<span>MAKATUBONG</span></h1>
+            </div>
+            <nav class="nav-bar">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="dashboard.html">My Account</a></li>
+                    <li><a href="https://www.facebook.com/mtmakatubongrestaurant    " class="cta-button" target="_blank">Contact us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container dashboard-layout">
+        
+        <aside class="dashboard-sidebar">
+            <div class="user-profile">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.dDKYQqVBsG1tIt2uJzEJHwHaHa?pid=Api&P=0&h=180" alt="User Avatar">
+                <h3>USER</h3>
+                <p></p>
+            </div>
+            <ul class="dashboard-nav">
+                <li><a href="#" class="active">Dashboard Overview</a></li>
+                <li><a href="#">My Reservations</a></li>
+                <li><a href="#">Order History</a></li>
+                <li><a href="#">Favorite Dishes</a></li>
+                <li><a href="#">Account Settings</a></li>
+                <li><a href="#" style="color: #c0392b;">Log Out</a></li>
+            </ul>
+        </aside>
+
+        <section class="dashboard-content">
+            <h2>Welcome back!</h2>
+            
+            <div class="dash-card-row">
+                <div class="dash-stat-card">
+                    <h4>Visits</h4>
+                    <div class="stat">0<span></span></div>
+                </div>
+                <div class="dash-stat-card">
+                    <h4>Upcoming Visits</h4>
+                    <div class="stat">0 <span>Reservation</span></div>
+                </div>
+                <div class="dash-stat-card">
+                    <h4>Total Orders</h4>
+                    <div class="stat">0<span>Orders</span></div>
+                </div>
+            </div>
+
+            <div class="recent-activity">
+                <h3>Recent Reservations & Orders</h3>
+                
+                <div class="activity-item">
+                    <div class="activity-info">
+                        <h4></h4>
+                        <p></p>
+                    </div>
+                    <div class="status-badge status-confirmed"></div>
+                </div>
+
+                <div class="activity-item">
+                    <div class="activity-info">
+                        <h4></h4>
+                        <p></p>
+                    </div>
+                    <div class="status-badge" style="background: #e2e3e5; color: #383d41;"></div>
+                </div>
+
+                <div class="activity-item">
+                    <div class="activity-info">
+                        <h4></h4>
+                        <p></p>
+                    </div>
+                    <div class="status-badge" style="background: #e2e3e5; color: #383d41;"></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <section class="sub-footer">
+        <div class="container">
+            <span>Find us on: Facebook | Instagram (@mtmakatubongrestaurant) | TikTok</span>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>© 2026 Mt. Makatubong Restaurant. All Rights Reserved. | <a href="#">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+    <script>
+    // SIDEBAR TAB SWITCHING
+    const navLinks = document.querySelectorAll(".dashboard-nav a");
+    const dashboardContent = document.querySelector(".dashboard-content");
+
+    // TAB CONTENTS
+    const tabData = {
+        overview: `
+            <h2>Welcome back!</h2>
+
+            <div class="dash-card-row">
+                <div class="dash-stat-card">
+                    <h4>Visits</h4>
+                    <div class="stat">0<span></span></div>
+                </div>
+
+                <div class="dash-stat-card">
+                    <h4>Upcoming Visits</h4>
+                    <div class="stat">0<span>Reservation</span></div>
+                </div>
+
+                <div class="dash-stat-card">
+                    <h4>Total Orders</h4>
+                    <div class="stat">0<span>Orders</span></div>
+                </div>
+            </div>
+
+            <div class="recent-activity">
+                <h3>Recent Reservations & Orders</h3>
+
+                <div class="activity-item">
+                    <div class="activity-info">
+                        <h4>No activity yet</h4>
+                        <p>Your recent activity will appear here.</p>
+                    </div>
+
+                    <div class="status-badge status-pending">
+                        Empty
+                    </div>
+                </div>
+            </div>
+        `,
+
+        reservations: `
+            <h2>My Reservations</h2>
+
+            <div class="recent-activity">
+                <h3>Create Reservation</h3>
+
+                <form class="fake-form">
+                    <input type="text" placeholder="Full Name">
+                    <input type="date">
+                    <input type="time">
+                    <input type="number" placeholder="Guests">
+                    <textarea placeholder="Special Requests"></textarea>
+
+                    <button type="button" class="fake-btn">
+                        Submit Reservation
+                    </button>
+                </form>
+            </div>
+        `,
+
+        orders: `
+            <h2>Order History</h2>
+
+            <div class="recent-activity">
+                <h3>Previous Orders</h3>
+
+                <div class="activity-item">
+                    <div class="activity-info">
+                        <h4>No orders found</h4>
+                        <p>Your food orders will appear here.</p>
+                    </div>
+
+                    <div class="status-badge status-pending">
+                        Empty
+                    </div>
+                </div>
+            </div>
+        `,
+
+        favorites: `
+            <h2>Favorite Dishes</h2>
+
+            <div class="recent-activity">
+                <h3>Favorites List</h3>
+
+                <textarea class="favorite-box"
+                placeholder="Type your favorite dishes here..."></textarea>
+            </div>
+        `,
+
+        settings: `
+            <h2>Account Settings</h2>
+
+            <div class="recent-activity">
+                <h3>Edit Profile</h3>
+
+                <form class="fake-form">
+                    <input type="text" placeholder="Username">
+                    <input type="email" placeholder="Email Address">
+                    <input type="password" placeholder="Password">
+
+                    <button type="button" class="fake-btn">
+                        Save Changes
+                    </button>
+                </form>
+            </div>
+        `
+    };
+
+    // TAB SWITCH FUNCTION
+    navLinks.forEach((link, index) => {
+        link.addEventListener("click", function(e) {
+            e.preventDefault();
+
+            navLinks.forEach(nav => nav.classList.remove("active"));
+            this.classList.add("active");
+
+            switch(index) {
+                case 0:
+                    dashboardContent.innerHTML = tabData.overview;
+                    break;
+
+                case 1:
+                    dashboardContent.innerHTML = tabData.reservations;
+                    break;
+
+                case 2:
+                    dashboardContent.innerHTML = tabData.orders;
+                    break;
+
+                case 3:
+                    dashboardContent.innerHTML = tabData.favorites;
+                    break;
+
+                case 4:
+                    dashboardContent.innerHTML = tabData.settings;
+                    break;
+
+                case 5:
+                    dashboardContent.innerHTML = `
+                        <div class="recent-activity">
+                            <h2>You have been logged out.</h2>
+                        </div>
+                    `;
+                    break;
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
